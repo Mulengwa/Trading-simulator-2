@@ -1,34 +1,28 @@
 # LuSE Paper Trading Simulator
 
-Learn how to invest on the **Lusaka Securities Exchange (LuSE)** without using real money.
+**Learn how to invest on the Lusaka Securities Exchange (LuSE) without risking real money.**
 
-You start with **ZMW 100,000** virtual cash and can buy/sell 8 major LuSE stocks over 65 trading days.
+This is a free educational tool that lets you practice buying and selling stocks using realistic simulated market data from the Lusaka Securities Exchange.
 
----
-
-## Two Versions
-
-### 1. Console / CLI Version (Recommended to start)
-
-Simple text-based version. Works anywhere Python is installed. No internet needed after download.
-
-**File:** `luse_trader.py`
-
-### 2. Web Version (Streamlit)
-
-Nice visual interface with charts. Requires Streamlit.
-
-**File:** `app.py`
+You start with **ZMW 100,000** in virtual cash and can trade 8 major Zambian companies over 65 trading days.
 
 ---
 
-## How to Run the Console Version
+## Quick Start (Console Version)
 
-1. Make sure you have Python installed.
-2. Put these two files in the same folder:
-   - `luse_trader.py`
-   - `luse_prices.csv`
-3. Open terminal / command prompt in that folder and run:
+### 1. Download the project
+- Click the green **Code** button above
+- Choose **Download ZIP**
+- Extract the ZIP file
+
+### 2. Install requirements
+Open a terminal in the project folder and run:
+
+```bash
+pip install pandas
+```
+
+### 3. Start the game
 
 ```bash
 python luse_trader.py
@@ -40,11 +34,13 @@ or
 python3 luse_trader.py
 ```
 
-That’s it. The game will start.
+That’s it — the simulator will start.
 
 ---
 
-## Menu Options (Console)
+## How to Play
+
+When the game starts you will see this menu:
 
 ```
 1. View market prices
@@ -58,9 +54,15 @@ That’s it. The game will start.
 9. Exit
 ```
 
+**Recommended way to play:**
+1. Press **1** to see today’s prices
+2. Press **2** to buy some shares
+3. Press **7** to move to the next day
+4. Repeat and watch your portfolio grow (or shrink!)
+
 ---
 
-## Stocks Included
+## Stocks Available
 
 | Ticker | Company                        | Sector                  |
 |--------|--------------------------------|-------------------------|
@@ -77,22 +79,44 @@ That’s it. The game will start.
 
 ## Features
 
-- Starting capital: ZMW 100,000
-- 0.5% brokerage fee on every trade
-- Day-by-day market progression
-- Track cash, holdings, average cost, and profit/loss
-- Full transaction history
-- Performance summary (peak, lowest, total return)
+- Starting capital: **ZMW 100,000**
+- Realistic **0.5% brokerage fee** on every trade
+- 65 days of simulated market data
+- Full portfolio tracking (cash, holdings, average cost, profit & loss)
+- Transaction history
+- Performance summary
+- Ability to reset and try different strategies
 
 ---
 
-## Tips for Learning
+## Optional: Web Version (with charts)
 
-- Don’t put all your money into one stock on day 1
-- Try different strategies and reset to compare
-- Notice how fees reduce your profits
-- Watch how different sectors move differently
+If you prefer a visual interface:
+
+```bash
+pip install streamlit plotly pandas
+streamlit run app.py
+```
 
 ---
 
-Enjoy learning!
+## Learning Tips
+
+- Don’t put all your money into one stock on the first day
+- Try different strategies (buy & hold vs active trading)
+- Notice how brokerage fees affect your final profit
+- Compare how different sectors (Mining, Energy, Banks, etc.) perform
+- Reset the simulation often and experiment
+
+---
+
+## Disclaimer
+
+This is an **educational project** only.  
+The price data is simulated.  
+It is not financial advice and should not be used for real investment decisions.
+
+---
+
+**Created for learning purposes.**  
+Feel free to use, share, and improve it.
